@@ -8,6 +8,8 @@ This repository does not describe a product, implementation, or engineering manu
 
 It defines an architectural classification framework.
 
+> GitHub does not set all formulas of several works in this repository. The articles [The Crown](https://petronus.eu/blog/crown-of-evolution/), [Structural Spin as a Forgetful Separation](https://petronus.eu/blog/structural-spin-forgetful-separation/), [The Double Fibre of Verification](https://petronus.eu/blog/the-double-fibre-of-verification/), [The Physics of Abstraction](https://petronus.eu/blog/the-physics-of-abstraction/), [Identity Does Not Drift](https://petronus.eu/blog/identity-does-not-drift/) and [What Castaneda Did Not Say](https://petronus.eu/blog/what-castaneda-did-not-say/) on petronus.eu show every formula of these works.
+
 ---
 
 ## Architectural Scope
